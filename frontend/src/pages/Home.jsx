@@ -766,11 +766,8 @@ function Home() {
             )}
 
             {/* Under every tab, so no visitor submits an inorganic compound
-                expecting a coordination name. Same words as the engine README. */}
-            <p className="field__hint">
-              Built for organic chemistry. Inorganic compounds and metal complexes may get a limited
-              name, or none.
-            </p>
+                expecting a coordination name. */}
+            <p className="field__hint">Built for organic chemistry.</p>
 
             {/* The switches sit SIDE BY SIDE, not stacked. The first two are
                 one decision in two halves -- how hard to try (best-effort) and
