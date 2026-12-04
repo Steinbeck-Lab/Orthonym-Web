@@ -7,7 +7,12 @@ frontend that depends on it.
 
 from typing import Literal, Optional
 
-from pydantic import BaseModel, Field
+# ponytail: a private engine name (the predicate its salt and complex rules
+# use). A rename fails this import at boot and turns CI red, which is the
+# signal to follow it.
+from orthonym.rules.ions import _has_metal
+from pydantic import BaseModel, Field, computed_field
+from rdkit import Chem
 
 from .engine_info import ENGINE_COMMIT, ENGINE_VERSION, OPSIN_VERSION
 from .name_check import MAX_CLAIMED_NAME_LENGTH, Verdict
@@ -124,6 +129,20 @@ class ResultItem(BaseModel):
     opsin_version: Optional[str] = OPSIN_VERSION
     engine_version: str = ENGINE_VERSION
     engine_commit: Optional[str] = ENGINE_COMMIT
+
+    # Derived, not stored: a cached row recomputes it, so no cache key bump.
+    @computed_field
+    @property
+    def organic_scope_note(self) -> bool:
+        """Whether a named row gets the "built for organic structures" line:
+        not a verified PIN, and the structure has no carbon or has a metal
+        (the engine's own metal test)."""
+        if not self.name or self.tier == "pin_verified":
+            return False
+        mol = Chem.MolFromSmiles(self.smiles, sanitize=False)
+        if mol is None:
+            return False
+        return all(atom.GetAtomicNum() != 6 for atom in mol.GetAtoms()) or _has_metal(mol)
 
 
 class TranslateResponse(BaseModel):

@@ -603,7 +603,7 @@ function Home() {
         </h1>
         </div>
 
-        <p className="home-hero__tagline">Verified IUPAC names for Chemical Structures</p>
+        <p className="home-hero__tagline">Verified IUPAC names for Organic Structures</p>
       </section>
 
       {/* ONE geometry per state, and the state is "is there anything to
@@ -764,6 +764,13 @@ function Home() {
                 />
               </div>
             )}
+
+            {/* Under every tab, so no visitor submits an inorganic compound
+                expecting a coordination name. Same words as the engine README. */}
+            <p className="field__hint">
+              Built for organic chemistry. Inorganic compounds and metal complexes may get a limited
+              name, or none.
+            </p>
 
             {/* The switches sit SIDE BY SIDE, not stacked. The first two are
                 one decision in two halves -- how hard to try (best-effort) and

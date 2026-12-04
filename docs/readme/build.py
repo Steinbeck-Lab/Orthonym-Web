@@ -265,7 +265,7 @@ def banner_narrow():
 <image href="data:image/png;base64,{wordmark}" x="60" y="92" width="680" height="150"/>
 {product_line(400, 312, 40, 20, 90)}
 <text class="body" x="400" y="412" text-anchor="middle" font-size="46" fill="{BODY}">Verified IUPAC names</text>
-<text class="body" x="400" y="474" text-anchor="middle" font-size="46" fill="{BODY}">for Chemical Structures</text>
+<text class="body" x="400" y="474" text-anchor="middle" font-size="46" fill="{BODY}">for Organic Structures</text>
 {banner_lamps(240, 80, 584, 40)}
 """, css, pad=40)
 
@@ -279,7 +279,7 @@ def banner():
 {reading_light(196, w, h, 420, 240)}
 <image href="data:image/png;base64,{wordmark}" x="360" y="100" width="880" height="194"/>
 {product_line(800, 360, 32, 16, 110)}
-<text class="body" x="800" y="428" text-anchor="middle" font-size="37" fill="{BODY}">Verified IUPAC names for Chemical Structures</text>
+<text class="body" x="800" y="428" text-anchor="middle" font-size="37" fill="{BODY}">Verified IUPAC names for Organic Structures</text>
 <text class="mono" x="800" y="484" text-anchor="middle" font-size="21" letter-spacing="4" fill="{MUTED}">DETERMINISTIC  ·  RULE-BASED  ·  EVERY NAME READ BACK BY OPSIN</text>
 {banner_lamps(704, 48, 544, 22)}
 """, css, pad=44)

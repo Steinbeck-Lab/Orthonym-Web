@@ -7,7 +7,7 @@ export const SITE_URL = 'https://orthonym.decimer.ai'
 
 export const ROUTE_META = {
   '/': {
-    title: 'Orthonym — free IUPAC name generator for chemical structures',
+    title: 'Orthonym — free IUPAC name generator for organic structures',
     description:
       'Free IUPAC naming tool. Paste SMILES, upload a file or draw a molecule and get its IUPAC name, read back by OPSIN and labelled with its confidence. Open source.',
   },
