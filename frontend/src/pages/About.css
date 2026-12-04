@@ -596,16 +596,9 @@
   padding: clamp(var(--s-lg), 3.5vw, var(--s-xl));
 }
 
+/* .prose (App.css) sets the face, measure and spacing; it has no list rules. */
 .scope__body {
-  max-width: 72ch;
   margin-top: var(--s-md);
-  font-family: var(--font-body);
-  line-height: 1.6;
-}
-
-.scope__body p,
-.scope__body ul {
-  margin: 0 0 var(--s-sm);
 }
 
 .scope__body ul {

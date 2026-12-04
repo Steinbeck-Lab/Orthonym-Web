@@ -382,7 +382,7 @@ function About() {
         <h2 className="about-section__title" id="scope-title">
           Scope: organic chemistry
         </h2>
-        <div className="scope__body">
+        <div className="prose scope__body">
           <p>
             Orthonym is built for organic structures. It follows the IUPAC recommendations for organic
             chemistry (the 2013 &ldquo;Blue Book&rdquo;), and it names many organometallic compounds by

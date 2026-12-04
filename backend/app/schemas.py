@@ -7,9 +7,10 @@ frontend that depends on it.
 
 from typing import Literal, Optional
 
-# ponytail: a private engine name. A rename fails this import at boot and
-# turns CI red, which is the signal to follow it.
-from orthonym.input_mol import _NON_METALS
+# ponytail: a private engine name (the predicate its salt and complex rules
+# use). A rename fails this import at boot and turns CI red, which is the
+# signal to follow it.
+from orthonym.rules.ions import _has_metal
 from pydantic import BaseModel, Field, computed_field
 from rdkit import Chem
 
@@ -95,20 +96,6 @@ class TranslateRequest(BaseModel):
     strip_salts: bool = False
 
 
-def outside_organic_scope(smiles: str, name: Optional[str], tier: Optional[str]) -> bool:
-    """Whether a named row gets the result card's "built for organic
-    structures" line: the structure has no carbon or has a metal, and the name
-    is not a verified PIN. The metal test is the engine's own non-metal set,
-    so this file adds no chemistry of its own."""
-    if not name or tier == "pin_verified":
-        return False
-    mol = Chem.MolFromSmiles(smiles, sanitize=False)
-    if mol is None:
-        return False
-    elements = {atom.GetAtomicNum() for atom in mol.GetAtoms()} - {0}
-    return 6 not in elements or bool(elements - _NON_METALS)
-
-
 class ResultItem(BaseModel):
     smiles: str
     status: Status
@@ -147,7 +134,15 @@ class ResultItem(BaseModel):
     @computed_field
     @property
     def organic_scope_note(self) -> bool:
-        return outside_organic_scope(self.smiles, self.name, self.tier)
+        """Whether a named row gets the "built for organic structures" line:
+        not a verified PIN, and the structure has no carbon or has a metal
+        (the engine's own metal test)."""
+        if not self.name or self.tier == "pin_verified":
+            return False
+        mol = Chem.MolFromSmiles(self.smiles, sanitize=False)
+        if mol is None:
+            return False
+        return all(atom.GetAtomicNum() != 6 for atom in mol.GetAtoms()) or _has_metal(mol)
 
 
 class TranslateResponse(BaseModel):

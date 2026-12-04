@@ -6,8 +6,8 @@
 // A code missing here is shown raw rather than hidden: a new engine code must
 // never turn a reason into silence.
 
-// A named row the backend flags (schemas.py outside_organic_scope): no carbon
-// or a metal, and not a verified PIN.
+// Not an abstain reason: the line under a NAMED row the backend flags
+// (schemas.py ResultItem.organic_scope_note).
 export const ORGANIC_SCOPE_NOTE =
   'Orthonym is built for organic structures. This name may be a limited one, not a full inorganic or coordination name.'
 
