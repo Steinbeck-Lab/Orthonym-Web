@@ -1,4 +1,8 @@
 fastapi
+# ponytail: fastapi 0.165.1 calls opentelemetry's get_logger with positional
+# arguments that 1.46 made keyword-only, so every request raises TypeError.
+# Drop this pin when a fastapi release fixes the call.
+opentelemetry-api<1.46
 uvicorn[standard]
 pydantic
 python-multipart
