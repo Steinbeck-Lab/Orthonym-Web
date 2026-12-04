@@ -7,7 +7,11 @@ frontend that depends on it.
 
 from typing import Literal, Optional
 
-from pydantic import BaseModel, Field
+# ponytail: a private engine name. A rename fails this import at boot and
+# turns CI red, which is the signal to follow it.
+from orthonym.input_mol import _NON_METALS
+from pydantic import BaseModel, Field, computed_field
+from rdkit import Chem
 
 from .engine_info import ENGINE_COMMIT, ENGINE_VERSION, OPSIN_VERSION
 from .name_check import MAX_CLAIMED_NAME_LENGTH, Verdict
@@ -91,6 +95,20 @@ class TranslateRequest(BaseModel):
     strip_salts: bool = False
 
 
+def outside_organic_scope(smiles: str, name: Optional[str], tier: Optional[str]) -> bool:
+    """Whether a named row gets the result card's "built for organic
+    structures" line: the structure has no carbon or has a metal, and the name
+    is not a verified PIN. The metal test is the engine's own non-metal set,
+    so this file adds no chemistry of its own."""
+    if not name or tier == "pin_verified":
+        return False
+    mol = Chem.MolFromSmiles(smiles, sanitize=False)
+    if mol is None:
+        return False
+    elements = {atom.GetAtomicNum() for atom in mol.GetAtoms()} - {0}
+    return 6 not in elements or bool(elements - _NON_METALS)
+
+
 class ResultItem(BaseModel):
     smiles: str
     status: Status
@@ -124,6 +142,12 @@ class ResultItem(BaseModel):
     opsin_version: Optional[str] = OPSIN_VERSION
     engine_version: str = ENGINE_VERSION
     engine_commit: Optional[str] = ENGINE_COMMIT
+
+    # Derived, not stored: a cached row recomputes it, so no cache key bump.
+    @computed_field
+    @property
+    def organic_scope_note(self) -> bool:
+        return outside_organic_scope(self.smiles, self.name, self.tier)
 
 
 class TranslateResponse(BaseModel):

@@ -1,4 +1,4 @@
-import { limitReasonFor } from '../lib/limitReasons'
+import { ORGANIC_SCOPE_NOTE, limitReasonFor } from '../lib/limitReasons'
 import { strippedNote, structureAlt, typedInput } from '../lib/strippedNote'
 import { NAMED_STATUSES, STATE_CLASS, VERIFIED_STATUSES, isMismatchHere, isUncheckedHere, stateLabelFor } from '../lib/statuses'
 import useDepiction from '../lib/useDepiction'
@@ -161,6 +161,7 @@ export default function Tile({
         !NAMED_STATUSES.has(status) ||
         status === 'best_effort' ||
         stripped ||
+        row.organic_scope_note ||
         (status === 'abstain' && formula)) && (
       <div className="tile__foot">
         {/* The state label lives with the name (in the olive verdict) for a
@@ -213,6 +214,7 @@ export default function Tile({
             error row's own message already says what went wrong. */}
         {!isPending && reason && <span className="tile__origin">{reason}</span>}
         {!isPending && stripped && <span className="tile__origin">{stripped}</span>}
+        {!isPending && row.organic_scope_note && <span className="tile__origin">{ORGANIC_SCOPE_NOTE}</span>}
         {!isPending && status === 'abstain' && formula && (
           <span className="tile__formula">
             Formula: <ChemFormula formula={formula} />

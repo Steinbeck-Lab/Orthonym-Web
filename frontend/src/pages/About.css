@@ -591,8 +591,30 @@
 .exits,
 .about-list,
 .collab-card,
+.scope,
 .details {
   padding: clamp(var(--s-lg), 3.5vw, var(--s-xl));
+}
+
+.scope__body {
+  max-width: 72ch;
+  margin-top: var(--s-md);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+.scope__body p,
+.scope__body ul {
+  margin: 0 0 var(--s-sm);
+}
+
+.scope__body ul {
+  padding-left: 1.25em;
+  list-style: disc;
+}
+
+.scope__body li + li {
+  margin-top: var(--s-xxs);
 }
 
 .about-section__head {

@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="docs/readme/banner-narrow.svg">
-  <img src="docs/readme/banner.svg" alt="Orthonym Web. Verified IUPAC names for chemical structures. Deterministic, rule-based, every name read back by OPSIN." width="100%">
+  <img src="docs/readme/banner.svg" alt="Orthonym Web. Verified IUPAC names for organic structures. Deterministic, rule-based, every name read back by OPSIN." width="100%">
 </picture>
 
 <br>
@@ -11,7 +11,7 @@
 
 <br>
 
-**A chemical structure goes in. An IUPAC name comes out, with the confidence it has actually earned.**
+**An organic structure goes in. An IUPAC name comes out, with the confidence it has actually earned.**
 
 [![Paper](https://img.shields.io/badge/paper-ChemRxiv-c41e3a?style=flat-square)](https://doi.org/10.26434/chemrxiv.15009769/v1)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-1a1a1a?style=flat-square)](LICENSE)
@@ -75,6 +75,25 @@ Built on [the Orthonym engine](#the-engine) · [OPSIN](https://github.com/dan209
 <img src="docs/screenshots/results.png" alt="Six molecules on the Translate page, one per state: ethanol, a Preferred IUPAC Name; a fused polycyclic, a verified fallback; retinol, a best-effort name from the general engine; sphingosine, a name not checked here because no round-trip result came back; uranium trioxide, not named; and an unreadable SMILES, an error." width="100%">
 
 <sub>Real results from the Translate page: one molecule for every state a result can be in.</sub>
+
+## Scope: organic chemistry
+
+Orthonym is built for organic structures. It follows the IUPAC recommendations for organic chemistry (the
+2013 "Blue Book"), and it names many organometallic compounds by them (diethylzinc, ferrocene). It does
+not implement inorganic or coordination nomenclature (the IUPAC "Red Book"); it uses only a few name forms
+that inorganic chemists also use (iron(III) chloride, trichlorido(methyl)titanium).
+
+Inorganic compounds and metal complexes often still get a name. What to expect:
+
+- Many simple salts, acids and hydrides get their usual names (sodium chloride, sulfuric acid, ammonia).
+- A metal complex usually gets a list of its parts or a salt-style name, not a coordination name. Cisplatin
+  drawn without its geometry is ammonia—chloride—platinum(2+) (2/2/1), a name that fits transplatin too.
+- Some other inorganic compounds get an organic-style name: silicon dioxide is 1,3-dioxa-2-silapropa-1,2-diene.
+- Many are declined (F[Xe]F, or cisplatin drawn with its geometry).
+
+Each such name is checked: OPSIN reads most of them back to the same atoms and charges, and `--provenance`
+shows how. But the check cannot see which atom a metal is bonded to, or the geometry around it. A name of a
+compound without carbon never carries the PIN label.
 
 ## When it cannot name a molecule
 

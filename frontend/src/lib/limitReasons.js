@@ -6,6 +6,11 @@
 // A code missing here is shown raw rather than hidden: a new engine code must
 // never turn a reason into silence.
 
+// A named row the backend flags (schemas.py outside_organic_scope): no carbon
+// or a metal, and not a verified PIN.
+export const ORGANIC_SCOPE_NOTE =
+  'Orthonym is built for organic structures. This name may be a limited one, not a full inorganic or coordination name.'
+
 const REASONS = Object.freeze({
   WILDCARD_ATOMS: 'The structure has wildcard atoms (*), which no IUPAC name can express.',
   UNSUPPORTED_ELEMENT: 'The structure has an element the engine does not name yet, such as a metal.',

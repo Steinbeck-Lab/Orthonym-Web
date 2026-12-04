@@ -2,7 +2,7 @@ import { NAMED_STATUSES, STATE_CLASS, stateLabelFor } from '../lib/statuses'
 import useDepiction from '../lib/useDepiction'
 import CopyButton from './CopyButton'
 import ShareButton from './ShareButton'
-import { limitReasonFor } from '../lib/limitReasons'
+import { ORGANIC_SCOPE_NOTE, limitReasonFor } from '../lib/limitReasons'
 import { strippedNote, structureAlt, typedInput } from '../lib/strippedNote'
 import ReportLink from './ReportLink'
 import ChemName from './Typeset'
@@ -89,6 +89,7 @@ function ResultRow({ row, index }) {
           )}
           {reason && <span className="limit-reason">{reason}</span>}
           {stripped && <span className="limit-reason">{stripped}</span>}
+          {!pending && row.organic_scope_note && <span className="limit-reason">{ORGANIC_SCOPE_NOTE}</span>}
           <ReportLink row={row} where="Home" settings={row.settings} />
         </td>
         <td className="results-cell--pic">
