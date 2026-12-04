@@ -9,7 +9,7 @@
 // Not an abstain reason: the line under a NAMED row the backend flags
 // (schemas.py ResultItem.organic_scope_note).
 export const ORGANIC_SCOPE_NOTE =
-  'Orthonym is built for organic structures. This name may be a limited one, not a full inorganic or coordination name.'
+  'Orthonym is built for organic structures.'
 
 const REASONS = Object.freeze({
   WILDCARD_ATOMS: 'The structure has wildcard atoms (*), which no IUPAC name can express.',

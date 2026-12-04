@@ -83,18 +83,6 @@ Orthonym is built for organic structures. It follows the IUPAC recommendations f
 not implement inorganic or coordination nomenclature (the IUPAC "Red Book"); it uses only a few name forms
 that inorganic chemists also use (iron(III) chloride, trichlorido(methyl)titanium).
 
-Inorganic compounds and metal complexes often still get a name. What to expect:
-
-- Many simple salts, acids and hydrides get their usual names (sodium chloride, sulfuric acid, ammonia).
-- A metal complex usually gets a list of its parts or a salt-style name, not a coordination name. Cisplatin
-  drawn without its geometry is ammonia—chloride—platinum(2+) (2/2/1), a name that fits transplatin too.
-- Some other inorganic compounds get an organic-style name: silicon dioxide is 1,3-dioxa-2-silapropa-1,2-diene.
-- Many are declined (F[Xe]F, or cisplatin drawn with its geometry).
-
-Each such name is checked: OPSIN reads most of them back to the same atoms and charges, and `--provenance`
-shows how. But the check cannot see which atom a metal is bonded to, or the geometry around it. A name of a
-compound without carbon never carries the PIN label.
-
 ## When it cannot name a molecule
 
 <img src="docs/screenshots/report.png" alt="A result card for uranium trioxide: Could not confidently name this, the formula O3U, and a Report SMILES on GitHub button" width="100%">
