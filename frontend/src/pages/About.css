@@ -596,18 +596,9 @@
   padding: clamp(var(--s-lg), 3.5vw, var(--s-xl));
 }
 
-/* .prose (App.css) sets the face, measure and spacing; it has no list rules. */
+/* .prose (App.css) sets the face, measure and spacing. */
 .scope__body {
   margin-top: var(--s-md);
-}
-
-.scope__body ul {
-  padding-left: 1.25em;
-  list-style: disc;
-}
-
-.scope__body li + li {
-  margin-top: var(--s-xxs);
 }
 
 .about-section__head {

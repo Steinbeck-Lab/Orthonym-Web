@@ -376,8 +376,8 @@ function About() {
         <p className="collab__line">An official collaboration for open science.</p>
       </section>
 
-      {/* The engine README's "Scope: organic chemistry" section, word for
-          word. Change the two together. */}
+      {/* Same text as the README's "Scope: organic chemistry" section.
+          Change the two together. */}
       <section className="scope card" aria-labelledby="scope-title">
         <h2 className="about-section__title" id="scope-title">
           Scope: organic chemistry
@@ -389,29 +389,6 @@ function About() {
             them (diethylzinc, ferrocene). It does not implement inorganic or coordination nomenclature
             (the IUPAC &ldquo;Red Book&rdquo;); it uses only a few name forms that inorganic chemists
             also use (iron(III) chloride, trichlorido(methyl)titanium).
-          </p>
-          <p>Inorganic compounds and metal complexes often still get a name. What to expect:</p>
-          <ul>
-            <li>
-              Many simple salts, acids and hydrides get their usual names (sodium chloride, sulfuric
-              acid, ammonia).
-            </li>
-            <li>
-              A metal complex usually gets a list of its parts or a salt-style name, not a coordination
-              name. Cisplatin drawn without its geometry is ammonia&mdash;chloride&mdash;platinum(2+)
-              (2/2/1), a name that fits transplatin too.
-            </li>
-            <li>
-              Some other inorganic compounds get an organic-style name: silicon dioxide is
-              1,3-dioxa-2-silapropa-1,2-diene.
-            </li>
-            <li>Many are declined (F[Xe]F, or cisplatin drawn with its geometry).</li>
-          </ul>
-          <p>
-            Each such name is checked: OPSIN reads most of them back to the same atoms and charges, and{' '}
-            <code>--provenance</code> shows how. But the check cannot see which atom a metal is bonded
-            to, or the geometry around it. A name of a compound without carbon never carries the PIN
-            label.
           </p>
         </div>
       </section>
