@@ -1,4 +1,4 @@
-# engine 1.1.0 9bef22e4fbd568dec5bf6d30c0b44a35407d3021
+# engine 1.1.0 00aac5c56d46d6aa60943db1fdeaec732cebed2f
 id	smiles	status	tier	name
 ellipticine	CC1=C2C=CN=CC2=C(C3=C1NC4=CC=CC=C43)C	pin	pin_verified	5,11-dimethyl-6H-pyrido[4,3-b]carbazole
 old-fallback-2026-10-01	COC1C2=C(C)C(=O)OC2CC2CCC(O)C(C)C21C	pin	pin_verified	6-hydroxy-4-methoxy-3,4a,5-trimethyl-4a,5,6,7,8,8a,9,9a-octahydronaphtho[2,3-b]furan-2(4H)-one
@@ -201,12 +201,12 @@ CHEMBL5764473	C/C=C/c1c(C)nc(-c2ccccc2)nc1Oc1ccc(C(=O)O)cc1	fallback	systematic_
 CHEMBL1689276	CC(=O)O[C@H]1CC[C@]2(C)[C@H]3C(=O)C=C4[C@@H]5C[C@@](C)(NC(=O)NS(C)(=O)=O)CC[C@]5(C)CC[C@@]4(C)[C@]3(C)CC[C@H]2C1(C)C	fallback	systematic_verified	(1S,2R,5R,7S,10S,11R,15R,17S,20S)-17-{[(methanesulfonyl)carbamoyl]amino}-1,2,6,6,10,17,20-heptamethyl-12-oxopentacyclo[12.8.0.0^2,11.0^5,10.0^15,20]docos-13-en-7-yl acetate
 CHEMBL1079532	C=C1[C@@H]2C[C@@H](O)[C@@H]3[C@](C2)(C(=O)O[C@H]2CC[C@@]4(C)CO[C@H]5OC[C@]23[C@H]54)[C@@H]1O	fallback	systematic_verified	(1S,2S,3R,5S,7R,8S,11S,14R,17S,20R)-3,7-dihydroxy-14-methyl-6-methylidene-10,16,18-trioxahexacyclo[12.5.1.1^5,8.0^1,11.0^2,8.0^17,20]henicosan-9-one
 CHEMBL3084736	CC(C)(C)[C@H](NC(=O)NC1(CS(=O)(=O)C(C)(C)C)CCCCC1)C(=O)N1C[C@H]2[C@@H]([C@H]1C(=O)NC1(C(=O)C(=O)NC3CC3)CC(O)C1)C2(C)C	fallback	systematic_verified	(1R,2S,5S)-N-[1-(cyclopropyloxamoyl)-3-hydroxycyclobutyl]-3-{[(1S)-1-({[1-(3,3-dimethyl-2,2-dioxo-2λ6-thiabutyl)cyclohexyl]carbamoyl}amino)-2,2-dimethylpropyl](oxo)methyl}-6,6-dimethyl-3-azabicyclo[3.1.0]hexane-2-carboxamide
-CHEMBL4069517	Nc1ncc2ccc(-c3ccc(NC(=S)Nc4cc(Br)cc(C(F)(F)F)c4)cc3)cc2n1	fallback	systematic_verified	2-amino-7-[4-({[3-bromo-5-(trifluoromethyl)anilino](sulfanylidene)methyl}amino)phenyl]quinazoline
+CHEMBL4069517	Nc1ncc2ccc(-c3ccc(NC(=S)Nc4cc(Br)cc(C(F)(F)F)c4)cc3)cc2n1	pin	pin_verified	N-[4-(2-aminoquinazolin-7-yl)phenyl]-N'-[3-bromo-5-(trifluoromethyl)phenyl]thiourea
 CHEMBL3656156	COC1CCC2(CC1)Cc1ccc(-c3ccc4cc[nH]c4c3)cc1C21N=C(N)N(C)O1	fallback	systematic_verified	3-amino-6'-(1H-indol-6-yl)-4''-methoxy-2-methyldispiro[[1,2,4]oxadiazole-5,1'-2,3-dihydro-1H-indene-2',1''-cyclohexane]
 CHEMBL4215352	Cc1cc(-c2c(Cl)cncc2OC(F)F)cc2c1NC(=O)C2	pin	pin_verified	5-[3-chloro-5-(difluoromethoxy)pyridin-4-yl]-7-methyl-1,3-dihydro-2H-indol-2-one
 CHEMBL5497837	Cc1occc1C(=O)N1CCN(C(=O)CCNC(=O)C(C)(C)C)CC1	fallback	systematic_verified	2,2-dimethyl-N-{3-[4-(2-methylfuran-3-carbonyl)piperazin-1-yl]-3-oxopropyl}propanamide
 CHEMBL1979370	Cn1cc(C(CC(=O)c2ccc(C3CCCCC3)cc2)C(=O)O)c2ccccc21	pin	pin_verified	4-(4-cyclohexylphenyl)-2-(1-methyl-1H-indol-3-yl)-4-oxobutanoic acid
-CHEMBL1802884	COc1cccc2[nH]c3c(c(=O)c12)CCCC3	pin	pin_verified	8-methoxy-1,2,3,4-tetrahydroacridin-9(10H)-one
+CHEMBL1802884	COc1cccc2[nH]c3c(c(=O)c12)CCCC3	pin	pin_verified	8-methoxy-1,3,4,10-tetrahydroacridin-9(2H)-one
 CHEMBL54870	Nc1nc(O)c(I)c(-c2cc(Cl)cc(Cl)c2)n1	pin	pin_verified	2-amino-6-(3,5-dichlorophenyl)-5-iodopyrimidin-4-ol
 CHEMBL5832339	O=C1CCCCC(c2ccc(-c3cc(Cl)ccc3-n3cnnn3)c[n+]2[O-])c2nc(c[nH]2)-c2cc(F)ccc2N1	fallback	systematic_verified	14-{5-[5-chloro-2-(1H-tetrazol-1-yl)phenyl]-1-oxidopyridin-1-ium-2-yl}-4-fluoro-9-oxo-8,16,18-triazatricyclo[13.2.1.0^2,7]octadeca-1(17),2(7),3,5,15(18)-pentaene
 CHEMBL371853	CSCC[C@H](NC(=O)c1cccc(C(=O)N[C@@H](CCSC)C(=O)N2CCCC2)c1)C(=O)N1CCCC1	fallback	systematic_verified	1-{[(1S)-3-(methylsulfanyl)-1-{[(3-{[(1S)-3-(methylsulfanyl)-1-(pyrrolidine-1-carbonyl)propyl]carbamoyl}phenyl)(oxo)methyl]amino}propyl](oxo)methyl}pyrrolidine
@@ -238,7 +238,7 @@ CHEMBL508553	O=C(Cc1cccc2ccccc12)N[C@H]1CCOC1=O	pin	pin_verified	2-(naphthalen-1
 CHEMBL4447688	Cc1cccc(N(C(=O)C2CCCCN2)C(C(=O)NC2CCCCC2)c2ccccc2)c1C	fallback	systematic_verified	N-[2-(cyclohexylamino)-2-oxo-1-phenylethyl]-N-(2,3-dimethylphenyl)piperidine-2-carboxamide
 CHEMBL5940968	CCc1ncc(-c2ccc3nc(NC(C)=O)cn3n2)cc1C(=O)N[C@H](C)c1cc(OC(F)(F)F)ccc1F	fallback	systematic_verified	N-{(1R)-1-[2-fluoro-5-(trifluoromethoxy)phenyl]ethyl}-5-(2-acetamidoimidazo[1,2-b]pyridazin-6-yl)-2-ethylpyridine-3-carboxamide
 CHEMBL233059	C[C@H](CO)Nc1nc(SCc2cccc(F)c2)nc2nc(N)sc12	fallback	systematic_verified	(2R)-2-[(2-amino-5-{[(3-fluorophenyl)methyl]sulfanyl}[1,3]thiazolo[4,5-d]pyrimidin-7-yl)amino]propan-1-ol
-CHEMBL1207645	CC(C)(C)C1=C(C(=O)O)N2C(=O)[C@H]([C@@H](O)c3ccncc3)[C@H]2O1	pin	pin_verified	(1R,5R,6R)-3-tert-butyl-6-[hydroxy(pyridin-4-yl)methyl]-7-oxo-4-oxa-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid
+CHEMBL1207645	CC(C)(C)C1=C(C(=O)O)N2C(=O)[C@H]([C@@H](O)c3ccncc3)[C@H]2O1	fallback	pin_unverified	(5R,6R)-3-tert-butyl-6-[(1R)-hydroxy(pyridin-4-yl)methyl]-7-oxo-4-oxa-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid
 CHEMBL2362696	CC1(C(=O)NCc2ccccc2)CCC(=O)N1C1CC1	pin	pin_verified	N-benzyl-1-cyclopropyl-2-methyl-5-oxopyrrolidine-2-carboxamide
 CHEMBL5289420	Cn1cc(-c2csc(-c3c[nH]c4ncccc34)n2)c2cc(Br)cnc21	fallback	systematic_verified	5-bromo-1-methyl-3-[2-(1H-pyrrolo[2,3-b]pyridin-3-yl)-1,3-thiazol-4-yl]-1H-pyrrolo[2,3-b]pyridine
 CHEMBL4171474	CC(C)(C)[C@@H](CO)NC(=O)c1nn(-c2cnccn2)c2c1C[C@@H]1C[C@H]21	fallback	systematic_verified	(2S)-N-[(4aS,5aS)-1-(pyrazin-2-yl)-4,4a,5,5a-tetrahydro-1H-cyclopropa[4,5]cyclopenta[1,2-c]pyrazole-3-carbonyl]-2-amino-3,3-dimethylbutan-1-ol
@@ -386,7 +386,7 @@ CHEMBL3633132	COCCCOc1cc(C[C@@H](C[C@H](N)[C@@H](O)C[C@H](C(=O)NCC(C)(C)Cn2cc(-c
 CHEMBL2419456	Nc1nc2ccccc2c2cc(-c3ccccc3)oc12	pin	pin_verified	2-phenylfuro[2,3-c]quinolin-4-amine
 CHEMBL2314683	O=C(NCc1ccc(F)cc1)c1cn2ccn(C3CCCCC3)c(=O)c2c(O)c1=O	fallback	systematic_verified	N-[(4-fluorophenyl)methyl]-2-cyclohexyl-9-hydroxy-1,8-dioxo-1,8-dihydro-2H-pyrido[1,2-a]pyrazine-7-carboxamide
 CHEMBL1514967	O=C(NCCSCc1ccccc1)C1CCN(S(=O)(=O)Cc2ccccc2)CC1	pin	pin_verified	N-[2-(benzylsulfanyl)ethyl]-1-(phenylmethanesulfonyl)piperidine-4-carboxamide
-CHEMBL513281	O=C1C2=C(CCCC2)S(=O)(=O)N1c1cccc(Cl)n1	fallback	systematic_verified	8-(6-chloropyridin-2-yl)-7,7,9-trioxo-7λ6-thia-8-azabicyclo[4.3.0]non-1(6)-ene
+CHEMBL513281	O=C1C2=C(CCCC2)S(=O)(=O)N1c1cccc(Cl)n1	pin	pin_verified	2-(6-chloropyridin-2-yl)-4,5,6,7-tetrahydro-1H-1λ6,2-benzothiazole-1,1,3(2H)-trione
 CHEMBL1408443	Cc1ccc(C)c(S(=O)(=O)c2cn(C)c3cc(F)c(F)cc3c2=O)c1	pin	pin_verified	3-(2,5-dimethylbenzene-1-sulfonyl)-6,7-difluoro-1-methylquinolin-4(1H)-one
 CHEMBL1484764	NS(=O)(=O)c1cccc(NC(=O)C2CC(=O)N(Cc3ccco3)C2)c1	pin	pin_verified	1-[(furan-2-yl)methyl]-5-oxo-N-(3-sulfamoylphenyl)pyrrolidine-3-carboxamide
 CHEMBL5766713	COCCn1nc(C)c(NC(=O)c2ccn3c2CCc2cnc(Nc4ccc(N5CCNCC5)cc4OC)nc2-3)c1C	pin	pin_verified	N-[1-(2-methoxyethyl)-3,5-dimethyl-1H-pyrazol-4-yl]-2-[2-methoxy-4-(piperazin-1-yl)anilino]-5,6-dihydropyrimido[4,5-e]indolizine-7-carboxamide
@@ -802,7 +802,7 @@ CHEMBL3818561	Cc1ccc(F)c(CSc2nc3c(=O)[nH]c(N)nc3[nH]2)c1	pin	pin_verified	2-amin
 CHEMBL1351095	Cc1ccc(CN2CCN(CC(=O)N3CCc4ccccc4C3)C2=O)cc1	fallback	systematic_verified	N-({3-[(4-methylphenyl)methyl]-2-oxoimidazolidin-1-yl}acetyl)-1,2,3,4-tetrahydroisoquinoline
 CHEMBL4475195	CS(=O)(=O)NC(=O)CNC(=O)c1ccc(Cl)c(Cl)c1	pin	pin_verified	3,4-dichloro-N-{2-[(methanesulfonyl)amino]-2-oxoethyl}benzamide
 CHEMBL2336652	O=C1c2ccccc2C(=O)c2c1ccc1nc(CCN3CCN(c4ccccc4)CC3)[nH]c21	pin	pin_verified	2-[2-(4-phenylpiperazin-1-yl)ethyl]-1H-anthra[1,2-d]imidazole-6,11-dione
-CHEMBL1897733	CCCCOCC1CN(CCCC)S(=O)(=O)c2c(Oc3ccc(C)cc3)cccc2O1	fallback	systematic_verified	5-(butoxymethyl)-3-butyl-11-(4-methylphenoxy)-2,2-dioxo-6-oxa-2λ6-thia-3-azabicyclo[5.4.0]undeca-1(11),7,9-triene
+CHEMBL1897733	CCCCOCC1CN(CCCC)S(=O)(=O)c2c(Oc3ccc(C)cc3)cccc2O1	pin	pin_verified	4-(butoxymethyl)-2-butyl-9-(4-methylphenoxy)-3,4-dihydro-5,1λ6,2-benzoxathiazepine-1,1(2H)-dione
 CHEMBL3245034	CCOC(=O)C(=O)Nc1cc(C(=O)O)cc(NC(=O)C(=O)OCC)c1C	pin	pin_verified	3,5-bis(2-ethoxy-2-oxoacetamido)-4-methylbenzoic acid
 CHEMBL3291396	C=C[C@]1(C)C[C@@H](OC(=O)CSc2cncc(NC(=O)CNCCO)c2)[C@]2(C)[C@H](C)CC[C@]3(CCC(=O)[C@H]32)[C@@H](C)[C@@H]1O	fallback	systematic_verified	(1S,2R,3S,4S,6R,7R,8R,14R)-4-ethenyl-3-hydroxy-2,4,7,14-tetramethyl-9-oxotricyclo[5.4.3.0^1,8]tetradecan-6-yl [(5-{2-[(2-hydroxyethyl)amino]acetamido}pyridin-3-yl)sulfanyl]acetate
 CHEMBL4167126	COC(=O)Cn1cc(COc2ccc3c(C)cc(=O)oc3c2)nn1	pin	pin_verified	methyl (4-{[(4-methyl-2-oxo-2H-1-benzopyran-7-yl)oxy]methyl}-1H-1,2,3-triazol-1-yl)acetate
@@ -963,7 +963,7 @@ CHEMBL3299165	O=C(O)c1cccc(C(=O)c2ccc(-c3ccccc3)s2)c1	pin	pin_verified	3-(5-phen
 CHEMBL506935	O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)cc(O)c12	fallback	systematic_verified	9-{[(2S,3R,4S,5S,6R)-4,5-dihydroxy-6-(hydroxymethyl)-3-{[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}oxan-2-yl]oxy}-3-(3,4-dihydroxyphenyl)-7-hydroxy-2-oxabicyclo[4.4.0]deca-1(10),3,6,8-tetraen-5-one
 CHEMBL6069303	CCOc1ccc(-c2nc(C(=O)NCCCCCCNC(=O)CN)c3[nH]c(=O)n(-c4ccccc4OC)c3n2)cc1	fallback	systematic_verified	N-[6-(2-aminoacetamido)hexyl]-3-(4-ethoxyphenyl)-9-(2-methoxyphenyl)-8-oxo-2,4,7,9-tetraazabicyclo[4.3.0]nona-1,3,5-triene-5-carboxamide
 CHEMBL5991470	O=C(NO)C(Cc1ccccc1)n1ncc2nc(-c3cncnc3)ccc21	pin	pin_verified	N-hydroxy-3-phenyl-2-[5-(pyrimidin-5-yl)-1H-pyrazolo[4,3-b]pyridin-1-yl]propanamide
-CHEMBL5864030	COc1cc(F)cc(NC2CCN(c3ccc(-c4cn[nH]c4)c(OC)n3)C2=O)c1	fallback	systematic_verified	3-(3-fluoro-5-methoxyanilino)-1-[6-methoxy-5-(1H-pyrazol-4-yl)pyridin-2-yl]-2-oxopyrrolidine
+CHEMBL5864030	COc1cc(F)cc(NC2CCN(c3ccc(-c4cn[nH]c4)c(OC)n3)C2=O)c1	pin	pin_verified	3-(3-fluoro-5-methoxyanilino)-1-[6-methoxy-5-(1H-pyrazol-4-yl)pyridin-2-yl]pyrrolidin-2-one
 CHEMBL5569812	COc1cc(C(=O)NC[C@](O)(c2cc3c(c(-c4ccc(F)cc4)n2)OC[C@]3(C)NS(C)(=O)=O)C(F)(F)F)cn2cc(CO)nc12	fallback	systematic_verified	8-(hydroxymethyl)-5-methoxy-N-{(2S)-3,3,3-trifluoro-2-[(7R)-2-(4-fluorophenyl)-7-(methanesulfonamido)-7-methyl-9-oxa-3-azabicyclo[4.3.0]nona-1(6),2,4-trien-4-yl]-2-hydroxypropyl}-1,7-diazabicyclo[4.3.0]nona-2,4,6,8-tetraene-3-carboxamide
 CHEMBL5978069	O=C(Nc1cn2nc(-c3c(-c4ccc(F)cc4)nc(C4CC4)n3C3CCN(C4COC4)CC3)ccc2n1)c1ccnc(F)c1	pin	pin_verified	N-(6-{2-cyclopropyl-4-(4-fluorophenyl)-1-[1-(oxetan-3-yl)piperidin-4-yl]-1H-imidazol-5-yl}imidazo[1,2-b]pyridazin-2-yl)-2-fluoropyridine-4-carboxamide
 CHEMBL5218820	COc1cc2[se]c(C(=O)CC(C)C(=O)O)cc2cc1O	pin	pin_verified	4-(5-hydroxy-6-methoxy-1-benzoselenophen-2-yl)-2-methyl-4-oxobutanoic acid
